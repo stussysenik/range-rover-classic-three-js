@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Range Rover Classic — product-view benchmark</title>
+    <meta
+      name="description"
+      content="A parametric Range Rover Classic built from published measurements, with a pass/fail fidelity and performance gate."
+    />
+    <link rel="stylesheet" href="./src/style.css" />
+  </head>
+  <body>
+    <canvas id="scene"></canvas>
+
+    <div class="loader" id="loader">
+      <span class="loader__mark">RRC</span>
+      <span class="loader__text">Building from the spec sheet…</span>
+    </div>
+    <p class="fatal" id="fatal" hidden role="alert"></p>
+
+    <header class="topbar">
+      <div class="brand">
+        <h1>Range Rover Classic</h1>
+        <p>Parametric product view · L100 · 1994–96 <span class="brand__tag">benchmark</span></p>
+      </div>
+      <dl class="speclist" aria-label="Published dimensions">
+        <div><dt>Length</dt><dd>4 478 mm</dd></div>
+        <div><dt>Width</dt><dd>1 813 mm</dd></div>
+        <div><dt>Height</dt><dd>1 792 mm</dd></div>
+        <div><dt>Wheelbase</dt><dd>2 540 mm</dd></div>
+        <div><dt>Clearance</dt><dd>206 mm</dd></div>
+        <div><dt>Tyre</dt><dd>205R16</dd></div>
+      </dl>
+    </header>
+
+    <section class="panel panel--views" aria-label="Views">
+      <div class="chips" id="viewChips"></div>
+    </section>
+
+    <section class="panel panel--paint" aria-label="Paint">
+      <span class="panel__label">Paint</span>
+      <div class="swatches" id="paintSwatches" role="group" aria-label="Paint finish"></div>
+      <span class="panel__label">Quality</span>
+      <div class="seg" id="tierSeg" role="group" aria-label="Quality tier"></div>
+      <span class="panel__label">Steering</span>
+      <div class="seg" id="handSeg" role="group" aria-label="Handedness"></div>
+    </section>
+
+    <section class="panel panel--measure" aria-label="Measured dimensions">
+      <div class="panel__head">
+        <h2>Measured</h2>
+        <span class="verdict" id="measureVerdict">—</span>
+      </div>
+      <div class="mhead"><span>Dimension</span><span>Model</span><span>Spec</span></div>
+      <div class="measure-body" id="measureBody"></div>
+      <p class="panel__foot">Values in millimetres. <span class="asterisk">*</span> derived, not published.</p>
+    </section>
+
+    <section class="panel panel--toggles" aria-label="Display">
+      <label class="check"><input type="checkbox" id="toggleInterior" checked /><span>Interior</span></label>
+      <label class="check"><input type="checkbox" id="toggleCutaway" /><span>Cutaway</span></label>
+      <label class="check"><input type="checkbox" id="toggleDims" /><span>Dimensions</span></label>
+      <label class="check"><input type="checkbox" id="toggleRotate" /><span>Turntable</span></label>
+      <div class="telemetry" aria-live="polite">
+        <div class="telemetry__cell"><span class="telemetry__label">fps</span><span class="telemetry__val" id="tFps">—</span></div>
+        <div class="telemetry__cell"><span class="telemetry__label">ms</span><span class="telemetry__val" id="tMs">—</span></div>
+        <div class="telemetry__cell"><span class="telemetry__label">calls</span><span class="telemetry__val" id="tCalls">—</span></div>
+        <div class="telemetry__cell"><span class="telemetry__label">tris</span><span class="telemetry__val" id="tTris">—</span></div>
+        <div class="telemetry__cell"><span class="telemetry__label">meshes</span><span class="telemetry__val" id="tMeshes">—</span></div>
+        <div class="telemetry__cell"><span class="telemetry__label">tex</span><span class="telemetry__val" id="tTex">—</span></div>
+      </div>
+    </section>
+
+    <script type="module" src="./src/main.ts"></script>
+  </body>
+</html>

@@ -1,0 +1,29 @@
+{
+  "name": "rr-classic-benchmark",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Range Rover Classic parametric product-view benchmark \u2014 web-only, measurement-driven, exterior + interior, with a pass/fail fidelity + performance gate.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --port 4173 --host",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "bench": "node bench/run.mjs",
+    "bench:update": "node bench/run.mjs --update",
+    "verify": "npm run typecheck && npm run test && npm run build && npm run bench",
+    "shots": "node tools/shots.mjs",
+    "smoke": "node tools/live-check.mjs"
+  },
+  "dependencies": {
+    "three": "^0.185.1"
+  },
+  "devDependencies": {
+    "@types/three": "^0.185.4",
+    "playwright": "^1.63.0",
+    "typescript": "^5.9.3",
+    "vite": "^5.4.21",
+    "vitest": "^3.2.7"
+  }
+}

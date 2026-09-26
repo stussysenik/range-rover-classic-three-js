@@ -1,0 +1,319 @@
+{
+  "recordedAt": "2026-09-26T00:10:13.912Z",
+  "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+  "capabilities": {
+    "webgl2": true,
+    "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)",
+    "vendor": "Google Inc. (Google)",
+    "renderer": "ANGLE (Google, Vulkan 1.3.0 (SwiftShader Device (Subzero) (0x0000C0DE)), SwiftShader driver)",
+    "maxTextureSize": 8192,
+    "maxSamples": 4,
+    "maxAnisotropy": 16,
+    "hardwareConcurrency": 8,
+    "deviceMemory": 16
+  },
+  "viewport": {
+    "width": 1280,
+    "height": 800,
+    "deviceScaleFactor": 1,
+    "settleFrames": 3
+  },
+  "views": [
+    "front",
+    "rear",
+    "left",
+    "right",
+    "top",
+    "hero",
+    "hero-low",
+    "three-quarter-rear",
+    "three-quarter-rear-low",
+    "front-arch",
+    "rear-arch",
+    "grille",
+    "tailgate",
+    "cabin",
+    "dash",
+    "dash-rh",
+    "loadspace",
+    "orbit-00",
+    "orbit-01",
+    "orbit-02",
+    "orbit-03",
+    "orbit-04",
+    "orbit-05",
+    "orbit-06",
+    "orbit-07",
+    "orbit-08",
+    "orbit-09",
+    "orbit-10",
+    "orbit-11"
+  ],
+  "dimension": [
+    {
+      "id": "length",
+      "label": "Overall length",
+      "measuredMm": 4478,
+      "specMm": 4478,
+      "toleranceMm": 20.5,
+      "deltaMm": 0,
+      "pass": true,
+      "provenance": "published"
+    },
+    {
+      "id": "width",
+      "label": "Body width (excl. mirrors)",
+      "measuredMm": 1813,
+      "specMm": 1813,
+      "toleranceMm": 29.5,
+      "deltaMm": 0,
+      "pass": true,
+      "provenance": "published"
+    },
+    {
+      "id": "height",
+      "label": "Overall height",
+      "measuredMm": 1804,
+      "specMm": 1792,
+      "toleranceMm": 14,
+      "deltaMm": 12,
+      "pass": true,
+      "provenance": "published"
+    },
+    {
+      "id": "groundClearance",
+      "label": "Ground clearance",
+      "measuredMm": 206,
+      "specMm": 206,
+      "toleranceMm": 13,
+      "deltaMm": 0,
+      "pass": true,
+      "provenance": "published"
+    },
+    {
+      "id": "wheelbase",
+      "label": "Wheelbase",
+      "measuredMm": 2540,
+      "specMm": 2540,
+      "toleranceMm": 4,
+      "deltaMm": 0,
+      "pass": true,
+      "provenance": "published"
+    },
+    {
+      "id": "trackFront",
+      "label": "Front track",
+      "measuredMm": 1486,
+      "specMm": 1486,
+      "toleranceMm": 4,
+      "deltaMm": 0,
+      "pass": true,
+      "provenance": "published"
+    },
+    {
+      "id": "trackRear",
+      "label": "Rear track",
+      "measuredMm": 1486,
+      "specMm": 1486,
+      "toleranceMm": 4,
+      "deltaMm": 0,
+      "pass": true,
+      "provenance": "published"
+    },
+    {
+      "id": "frontOverhang",
+      "label": "Front overhang",
+      "measuredMm": 900,
+      "specMm": 900,
+      "toleranceMm": 44,
+      "deltaMm": 0,
+      "pass": true,
+      "provenance": "derived"
+    },
+    {
+      "id": "rearOverhang",
+      "label": "Rear overhang",
+      "measuredMm": 1038,
+      "specMm": 1038,
+      "toleranceMm": 44,
+      "deltaMm": 0,
+      "pass": true,
+      "provenance": "derived"
+    },
+    {
+      "id": "datumFrontAxle",
+      "label": "Front axle agrees with datum",
+      "measuredMm": 900,
+      "specMm": 900,
+      "toleranceMm": 44,
+      "deltaMm": 0,
+      "pass": true,
+      "provenance": "derived"
+    },
+    {
+      "id": "datumRearAxle",
+      "label": "Rear axle agrees with datum",
+      "measuredMm": 1038,
+      "specMm": 1038,
+      "toleranceMm": 44,
+      "deltaMm": 0,
+      "pass": true,
+      "provenance": "derived"
+    },
+    {
+      "id": "datumLengthCloses",
+      "label": "Overhangs close to length",
+      "measuredMm": 4478,
+      "specMm": 4478,
+      "toleranceMm": 20.5,
+      "deltaMm": 0,
+      "pass": true,
+      "provenance": "derived"
+    }
+  ],
+  "cost": [
+    {
+      "id": "build",
+      "tier": "draft",
+      "valueMs": 760,
+      "budget": 2500,
+      "pass": true
+    },
+    {
+      "id": "firstFrame",
+      "tier": "draft",
+      "valueMs": 6660.4,
+      "budget": 20000,
+      "pass": true
+    },
+    {
+      "id": "draw calls",
+      "tier": "draft",
+      "value": 283,
+      "budget": 420,
+      "pass": true
+    },
+    {
+      "id": "triangles",
+      "tier": "draft",
+      "value": 190582,
+      "budget": 400000,
+      "pass": true
+    },
+    {
+      "id": "textures",
+      "tier": "draft",
+      "value": 11,
+      "budget": 64,
+      "pass": true
+    },
+    {
+      "id": "geometries",
+      "tier": "draft",
+      "value": 100,
+      "budget": 320,
+      "pass": true
+    },
+    {
+      "id": "meshes",
+      "tier": "draft",
+      "value": 100,
+      "pass": true
+    },
+    {
+      "id": "draw calls",
+      "tier": "balanced",
+      "value": 283,
+      "budget": 420,
+      "pass": true
+    },
+    {
+      "id": "triangles",
+      "tier": "balanced",
+      "value": 190582,
+      "budget": 400000,
+      "pass": true
+    },
+    {
+      "id": "textures",
+      "tier": "balanced",
+      "value": 11,
+      "budget": 64,
+      "pass": true
+    },
+    {
+      "id": "geometries",
+      "tier": "balanced",
+      "value": 100,
+      "budget": 320,
+      "pass": true
+    },
+    {
+      "id": "meshes",
+      "tier": "balanced",
+      "value": 100,
+      "pass": true
+    },
+    {
+      "id": "draw calls",
+      "tier": "reference",
+      "value": 283,
+      "budget": 420,
+      "pass": true
+    },
+    {
+      "id": "triangles",
+      "tier": "reference",
+      "value": 190582,
+      "budget": 400000,
+      "pass": true
+    },
+    {
+      "id": "textures",
+      "tier": "reference",
+      "value": 11,
+      "budget": 64,
+      "pass": true
+    },
+    {
+      "id": "geometries",
+      "tier": "reference",
+      "value": 100,
+      "budget": 320,
+      "pass": true
+    },
+    {
+      "id": "meshes",
+      "tier": "reference",
+      "value": 100,
+      "pass": true
+    },
+    {
+      "id": "fps",
+      "tier": "draft",
+      "rendererClass": "software",
+      "value": 0.7,
+      "budget": null,
+      "gated": false,
+      "pass": true
+    },
+    {
+      "id": "fps",
+      "tier": "balanced",
+      "rendererClass": "software",
+      "value": 0.5,
+      "budget": null,
+      "gated": false,
+      "pass": true
+    },
+    {
+      "id": "fps",
+      "tier": "reference",
+      "rendererClass": "software",
+      "value": 0.3,
+      "budget": null,
+      "gated": false,
+      "pass": true
+    }
+  ]
+}
